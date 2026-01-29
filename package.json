@@ -1,0 +1,22 @@
+{
+  "name": "stutzeerevamp",
+  "version": "1.0.0",
+  "main": "index.js",
+"scripts": {
+  "test": "playwright test",
+  "test:organiser": "playwright test tests/OrganiserCRUD.spec.ts --workers=1",
+  "test:organiser:report": "playwright test tests/OrganiserCRUD.spec.ts --workers=1 && playwright show-report"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.1.0",
+    "@types/winston": "^2.4.4"
+  },
+  "dependencies": {
+    "winston": "^3.19.0"
+  }
+}
